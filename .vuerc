@@ -1,0 +1,6 @@
+{
+  "plugins": {
+    "linter": true,
+    "@typescript-eslint/parser": true
+  }
+}

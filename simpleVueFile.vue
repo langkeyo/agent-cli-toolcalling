@@ -1,0 +1,13 @@
+<template>
+  <div class="hello">
+    <h1>{{ msg }}, Vue!</h1>
+  </div>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      msg: 'Hello'}},
+}
+</script>

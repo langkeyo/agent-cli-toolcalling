@@ -1,0 +1,63 @@
+{
+  "general": {
+    "preferredEditor": "code",
+    "checkpointing": {
+      "enabled": false
+    }
+  },
+  "output": {
+    "format": "text"
+  },
+  "ui": {
+    "theme": "default",
+    "hideTips": false,
+    "showLineNumbers": true,
+    "useFullWidth": true
+  },
+  "model": {
+    "name": "qwen3:8b",
+    "maxSessionTurns": -1,
+    "compressionThreshold": 0.5
+  },
+  "modelConfigs": {
+    "aliases": {
+      "default": {
+        "modelConfig": {
+          "generateContentConfig": {
+            "temperature": 0.1,
+            "maxOutputTokens": 4096
+          }
+        }
+      }
+    }
+  },
+  "context": {
+    "fileName": ["CONTEXT.md", "GEMINI.md"],
+    "discoveryMaxDirs": 200,
+    "fileFiltering": {
+      "respectGitIgnore": true,
+      "respectGeminiIgnore": true
+    }
+  },
+  "tools": {
+    "sandbox": false,
+    "autoAccept": false,
+    "enableToolOutputTruncation": true,
+    "truncateToolOutputThreshold": 4000000,
+    "truncateToolOutputLines": 1000
+  },
+  "useSmartEdit": true,
+  "useWriteTodos": true,
+  "experimental": {
+    "enableAgents": false
+  },
+  "telemetry": {
+    "enabled": false
+  },
+  "privacy": {
+    "usageStatisticsEnabled": false
+  },
+  "advanced": {
+    "excludedEnvVars": ["DEBUG", "DEBUG_MODE"]
+  }
+}

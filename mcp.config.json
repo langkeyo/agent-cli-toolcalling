@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "fastmcp-tools": {
+      "command": "python",
+      "args": ["-m", "fastmcp_tools"],
+      "env": {
+        "PYTHONPATH": "."
+      }
+    }
+  },
+  "model": "qwen3:8b",
+  "temperature": 0.1,
+  "max_tokens": 4096
+}

@@ -1,0 +1,64 @@
+# .geminiignore - Files and directories to be ignored by the Gemini CLI system
+# This follows the Gemini CLI standards for ignoring files during context discovery
+
+# Build directories
+build/
+dist/
+node_modules/
+target/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Configuration and state
+*.config
+config/
+.settings/
+
+# Git
+.git/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary files
+*.tmp
+*.temp
+*.tmp.*
+*.temp.*
+
+# Generated files during execution
+generated_file_*.py
+*.generated
+
+# Sensitive files
+.env
+*.key
+*.pem
+*.crt
+
+# Documentation and tests (if not needed in context)
+docs/
+tests/
+test_*.py
+*_test.py
